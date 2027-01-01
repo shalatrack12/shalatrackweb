@@ -1,187 +1,258 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>ShalaTrack</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ShalaTrack helps schools manage attendance, parent notifications and school operations with a simple digital platform.">
+  <meta name="theme-color" content="#f7f9fc">
+  <title>ShalaTrack | Smarter School Management</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Keep the existing stylesheet for the other website pages. -->
   <link rel="stylesheet" href="styles.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- Homepage-only styles prevent changes to Features, Pricing, Contact and other pages. -->
+  <link rel="stylesheet" href="homepage.css">
 </head>
 
-<body>
+<body class="home-page">
 
-<!-- NAVBAR -->
-<header class="navbar">
+<header class="navbar home-navbar">
+  <a class="logo home-logo" href="index.html" aria-label="ShalaTrack home">
+    <span class="logo-blue">SHALA</span><span class="logo-green">TRACK</span>
+  </a>
 
-  <div class="logo">
-    <span class="logo-blue">SHALA</span>
-    <span class="logo-green">TRACK</span>
-  </div>
+  <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links" onclick="toggleMenu()">☰</button>
 
-  <!-- ☰ HAMBURGER -->
-  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
-
-  <nav id="nav-links">
-    <a href="index.html">Home</a>
+  <nav id="nav-links" aria-label="Main navigation">
+    <a class="active" href="index.html">Home</a>
     <a href="features.html">Features</a>
     <a href="pricing.html">Pricing</a>
-    <a href="contact.html">Contact</a>
     <a href="about.html">About</a>
-    <a href="privacy-policy.html">privacy&policy</a>
-    <a href="terms.html">Terms & Conditions</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="terms.html">Terms</a>
   </nav>
 
-  <a href="contact.html#contact-form" class="btn">Get Demo</a>
-
+  <a href="contact.html#contact-form" class="btn home-nav-cta">Get a demo <span aria-hidden="true">↗</span></a>
 </header>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-left">
-    <h1>Transform School Attendance Digitally</h1>
-    <p>
-      Manage attendance, notify parents instantly, and improve discipline with ShalaTrack.
-    </p>
-
-    <div class="hero-buttons">
-      <a href="contact.html#contact-form" class="btn">Book Free Demo</a>
-      <!--<a href="videos/demo.mp4" class="btn secondary" target="_blank">-->
-  Watch Demo
-</a>
-    </div>
-  </div>
-
-  <div class="hero-right">
-
-    <!-- 🎥 VIDEO START -->
-    <!-- Replace "videos/demo.mp4" with your actual video file path -->
-    <!-- Example: videos/shalatrack-demo.mp4 -->
-
-    <video controls width="100%">
-      <source src="shallademo.mp4" type="video/mp4">
-      
-      <!-- If video not supported -->
-      Your browser does not support the video tag.
-    </video>
-
-    <!-- 🎥 VIDEO END -->
-
-  </div>
-</section>
-
-<!-- FEATURES -->
-<section class="split">
-  <div class="split-img">
-    <img src="staffmockup.png" alt="Staff Interface">
-  </div>
-  <div class="split-text">
-    <h2>Your entire school in one dashboard</h2>
-    <p>
-      Manage teachers, students, attendance, and reports from one powerful platform.
-    </p>
-  </div>
-</section>
-
-<section class="split reverse">
-  <div class="split-img">
-    <img src="historymock.png" alt="Attendance History">
-  </div>
-  <div class="split-text">
-    <h2>Real-time analytics & reports</h2>
-    <p>
-      Track attendance trends, generate reports, and monitor performance instantly.
-    </p>
-  </div>
-</section>
-
-<section class="split">
-  <div class="split-text">
-    <h2>Setup schools in seconds</h2>
-    <p>
-      Create and manage multiple institutions easily with centralized control.
-    </p>
-  </div>
-</section>
-
-<section class="split reverse">
-  <div class="split-text">
-    <h2>Built for teachers</h2>
-    <p>
-      Simple and fast interface for marking attendance in seconds.
-    </p>
-  </div>
-</section>
-
-<!-- TESTIMONIAL -->
-<section class="testimonial">
-  <h2>Trusted by Schools</h2>
-
-  <div class="test-grid">
-    <div class="test-card">
-      <p>“ShalaTrack reduced our attendance work by 80%.”</p>
-      <span>- School Principal</span>
+<main>
+  <section class="home-hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> A simpler way to run your school</div>
+      <h1>Bring your school<br><span>together in one place.</span></h1>
+      <p class="hero-description">
+        Make attendance easier, keep parents informed and give your school team a clearer view of everyday operations with ShalaTrack.
+      </p>
+      <div class="hero-actions">
+        <a href="contact.html#contact-form" class="btn primary-cta">Book a free demo <span aria-hidden="true">→</span></a>
+        <a href="#watch-demo" class="text-cta">Explore the demo <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-note">
+        <span class="note-check">✓</span>
+        Designed to make everyday school work simpler
+      </div>
     </div>
 
-    <div class="test-card">
-      <p>“Parents love instant WhatsApp updates.”</p>
-      <span>- Admin</span>
+    <div class="hero-visual" aria-label="ShalaTrack product demonstration">
+      <div class="visual-glow"></div>
+      <div class="visual-topline"><span class="live-dot"></span> SCHOOL MANAGEMENT, MADE CLEAR</div>
+      <div class="dashboard-preview">
+        <div class="preview-sidebar">
+          <div class="preview-brand"><span class="mini-mark">S</span> ShalaTrack</div>
+          <div class="preview-menu active"><span>▦</span> Overview</div>
+          <div class="preview-menu"><span>✓</span> Attendance</div>
+          <div class="preview-menu"><span>♙</span> Students</div>
+          <div class="preview-menu"><span>▤</span> Reports</div>
+          <div class="preview-menu"><span>⚙</span> Settings</div>
+        </div>
+        <div class="preview-main">
+          <div class="preview-heading">
+            <div><small>WELCOME BACK</small><strong>School overview</strong></div>
+            <div class="preview-avatar">ST</div>
+          </div>
+          <div class="preview-subtitle">A quick look at your school</div>
+          <div class="preview-metrics">
+            <div class="metric-card"><span>Students</span><b>Overview</b><i class="metric-icon blue">♙</i></div>
+            <div class="metric-card"><span>Attendance</span><b>Today</b><i class="metric-icon green">✓</i></div>
+          </div>
+          <div class="preview-panel">
+            <div class="panel-title">Attendance activity <span>School dashboard</span></div>
+            <div class="chart-bars">
+              <i style="height:38%"></i><i style="height:57%"></i><i style="height:48%"></i>
+              <i style="height:75%"></i><i style="height:62%"></i><i style="height:88%"></i><i style="height:70%"></i>
+            </div>
+            <div class="chart-labels"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+          </div>
+          <div class="preview-foot"><span class="status-pip"></span> Your school information, organised</div>
+        </div>
+      </div>
+      <div class="floating-note"><span class="floating-check">✓</span><span><b>Stay informed</b><small>Keep school updates connected</small></span></div>
+    </div>
+  </section>
+
+  <section class="trust-strip" aria-label="ShalaTrack platform benefits">
+    <span>MADE FOR EVERYDAY SCHOOL WORK</span>
+    <div><b>Attendance</b><i></i><b>Parent updates</b><i></i><b>Reports</b><i></i><b>School operations</b></div>
+  </section>
+
+  <section class="demo-section" id="watch-demo">
+    <div class="section-heading">
+      <span class="section-kicker">SEE SHALATRACK IN ACTION</span>
+      <h2>Get to know your school dashboard.</h2>
+      <p>Watch the product walkthrough to see how ShalaTrack can support your school's daily workflow.</p>
+    </div>
+    <div class="video-shell">
+      <video controls preload="metadata" playsinline>
+        <source src="shallademo.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+    <p class="video-caption">Product walkthrough · ShalaTrack</p>
+  </section>
+
+  <section class="benefits-section">
+    <div class="section-heading">
+      <span class="section-kicker">ONE CONNECTED WORKSPACE</span>
+      <h2>Less time managing tasks.<br>More time supporting students.</h2>
+      <p>Bring important school activities into a clear, easy-to-use digital workflow.</p>
+    </div>
+
+    <div class="benefit-grid">
+      <article class="benefit-card">
+        <div class="benefit-number">01</div>
+        <div class="benefit-icon icon-blue">✓</div>
+        <h3>Attendance, made simpler</h3>
+        <p>Help teachers record student attendance and give administrators a clearer view of attendance information.</p>
+        <a href="features.html">Explore features <span>→</span></a>
+      </article>
+      <article class="benefit-card featured-benefit">
+        <div class="benefit-number">02</div>
+        <div class="benefit-icon icon-green">↗</div>
+        <h3>Keep parents informed</h3>
+        <p>Support timely parent communication with school updates and attendance-related notifications.</p>
+        <a href="features.html">Explore features <span>→</span></a>
+      </article>
+      <article class="benefit-card">
+        <div class="benefit-number">03</div>
+        <div class="benefit-icon icon-violet">▤</div>
+        <h3>Clearer school reports</h3>
+        <p>Review attendance history and reports to make everyday school administration more organised.</p>
+        <a href="features.html">Explore features <span>→</span></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="product-story">
+    <div class="story-image">
+      <img src="staffmockup.png" alt="ShalaTrack staff interface" loading="lazy">
+      <div class="image-label"><span>01</span> A connected school workspace</div>
+    </div>
+    <div class="story-copy">
+      <span class="section-kicker">FOR SCHOOL TEAMS</span>
+      <h2>Your school at a glance.</h2>
+      <p>Bring student, teacher and attendance information into one dashboard. Give your team a practical way to manage routine school activities.</p>
+      <ul class="check-list">
+        <li><span>✓</span> Organised student and staff information</li>
+        <li><span>✓</span> Easy access to attendance records</li>
+        <li><span>✓</span> A central view for school administrators</li>
+      </ul>
+      <a href="features.html" class="inline-link">Discover ShalaTrack features <span>→</span></a>
+    </div>
+  </section>
+
+  <section class="product-story reverse-story">
+    <div class="story-image">
+      <img src="historymock.png" alt="ShalaTrack attendance history interface" loading="lazy">
+      <div class="image-label"><span>02</span> Attendance history and insights</div>
+    </div>
+    <div class="story-copy">
+      <span class="section-kicker">BETTER VISIBILITY</span>
+      <h2>Turn attendance records into useful information.</h2>
+      <p>Review attendance history and reports without depending only on scattered registers and manual calculations.</p>
+      <ul class="check-list">
+        <li><span>✓</span> Review attendance history</li>
+        <li><span>✓</span> Access useful attendance reports</li>
+        <li><span>✓</span> Keep school records organised</li>
+      </ul>
+      <a href="features.html" class="inline-link">See how it works <span>→</span></a>
+    </div>
+  </section>
+
+  <section class="simple-setup">
+    <div class="setup-copy">
+      <span class="section-kicker">BUILT AROUND YOUR SCHOOL</span>
+      <h2>Get your school started with a guided demo.</h2>
+      <p>See the workflow, discuss your school's requirements and understand how ShalaTrack can fit into your day-to-day operations.</p>
+      <a href="contact.html#contact-form" class="btn primary-cta">Talk to our team <span>→</span></a>
+    </div>
+    <div class="setup-steps">
+      <div class="setup-step"><span>1</span><div><b>Book a demo</b><small>Tell us about your school.</small></div></div>
+      <div class="setup-step"><span>2</span><div><b>Explore the platform</b><small>Walk through the key workflows.</small></div></div>
+      <div class="setup-step"><span>3</span><div><b>Plan your onboarding</b><small>Discuss the next steps with our team.</small></div></div>
+    </div>
+  </section>
+
+  <section class="home-cta">
+    <div class="cta-orb orb-one"></div><div class="cta-orb orb-two"></div>
+    <div class="cta-content">
+      <span class="section-kicker">LET'S MAKE SCHOOL MANAGEMENT SIMPLER</span>
+      <h2>Ready to see ShalaTrack<br>in your school?</h2>
+      <p>Book a free demo and explore a more organised way to manage everyday school work.</p>
+      <a href="contact.html#contact-form" class="btn cta-white-btn">Book your free demo <span>→</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="home-footer">
+  <div class="footer-main">
+    <div class="footer-brand">
+      <a class="logo home-logo" href="index.html"><span class="logo-blue">SHALA</span><span class="logo-green">TRACK</span></a>
+      <p>Smart attendance. Simpler school management.</p>
+    </div>
+    <div class="footer-nav">
+      <b>Explore</b>
+      <a href="features.html">Features</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+    </div>
+    <div class="footer-nav">
+      <b>Support</b>
+      <a href="contact.html">Contact us</a>
+      <a href="privacy-policy.html">Privacy policy</a>
+      <a href="terms.html">Terms &amp; conditions</a>
+    </div>
+    <div class="footer-contact">
+      <b>See ShalaTrack in action</b>
+      <p>Have questions about bringing ShalaTrack to your school?</p>
+      <a href="contact.html#contact-form">Book a demo <span>↗</span></a>
     </div>
   </div>
-</section>
-
-<!-- STATS -->
-<section class="stats">
-  <div>
-    <h1>20+</h1>
-    <p>Schools</p>
-  </div>
-
-  <div>
-    <h1>20K+</h1>
-    <p>Students</p>
-  </div>
-
-  <div>
-    <h1>99%</h1>
-    <p>Satisfaction</p>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="cta">
-  <div class="cta-text">
-    <h1>Start Digitizing Your School Today</h1>
-    <p>Book a free demo and see ShalaTrack in action.</p>
-    <a href="contact.html#contact-form" class="btn">Get Free Demo</a>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer> 
-  <div> 
-    <h2>ShalaTrack</h2> 
-    <p>"Smart attendance - made easy"</p>
-
-    <div class="footer-links">
-      <a href="privacy-policy.html">Privacy Policy</a>
-      <a href="terms.html">Terms & Conditions</a>
-      <a href="contact.html">Contact Us</a>
-    </div>
-
-    <p>© 2026 ShalaTrack. All rights reserved.</p>
-  </div>
+  <div class="footer-bottom"><span>© 2027 ShalaTrack. All rights reserved.</span><span>Built to support better school workflows.</span></div>
 </footer>
 
-<!-- SCRIPT -->
 <script>
 function toggleMenu() {
   const nav = document.getElementById("nav-links");
-  nav.classList.toggle("active");
+  const toggle = document.querySelector(".menu-toggle");
+  const isOpen = nav.classList.toggle("active");
+  toggle.setAttribute("aria-expanded", String(isOpen));
+  toggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
 }
+
+document.querySelectorAll("#nav-links a").forEach((link) => {
+  link.addEventListener("click", () => {
+    const nav = document.getElementById("nav-links");
+    const toggle = document.querySelector(".menu-toggle");
+    nav.classList.remove("active");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.setAttribute("aria-label", "Open navigation");
+  });
+});
 </script>
 
 </body>
 </html>
-
