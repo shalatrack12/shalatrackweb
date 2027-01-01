@@ -1,95 +1,351 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>ShalaTrack Features</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore ShalaTrack school management features including attendance, parent alerts, fee management, student records and reports.">
+  <meta name="theme-color" content="#f7f9fc">
+  <title>ShalaTrack Features | School Management Platform</title>
 
-<link rel="stylesheet" href="styles.css">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 
-<body>
+<body class="home-page feature-page">
 
-<!-- NAVBAR -->
-<header class="navbar">
-  <div class="logo">
-    <span class="logo-blue">SHALA</span>
-    <span class="logo-green">TRACK</span>
-  </div>
+<header class="navbar home-navbar">
+  <a class="logo home-logo" href="index.html" aria-label="ShalaTrack home">
+    <span class="logo-blue">SHALA</span><span class="logo-green">TRACK</span>
+  </a>
 
-  <nav>
+  <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links" onclick="toggleMenu()">☰</button>
+
+  <nav id="nav-links" aria-label="Main navigation">
     <a href="index.html">Home</a>
-    <a href="features.html">Features</a>
+    <a class="active" href="features.html">Features</a>
     <a href="pricing.html">Pricing</a>
     <a href="about.html">About</a>
     <a href="contact.html">Contact</a>
-     <a href="privacy-policy.html">privacy&policy</a>
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="terms.html">Terms</a>
   </nav>
 
-  <button class="btn">Get Demo</button>
+  <a href="contact.html#contact-form" class="btn home-nav-cta">Get a demo <span aria-hidden="true">↗</span></a>
 </header>
 
-<!-- HERO -->
-<section class="hero" style="flex-direction:column; text-align:center;">
-  <h1>Powerful Features for Modern Schools</h1>
-  <p>Everything you need to manage your school efficiently.</p>
-</section>
-
-<!-- FEATURES GRID -->
-<section class="features-section">
-
-  <div class="features-grid">
-
-    <div class="feature-card">
-      <h3>📊 Attendance Management</h3>
-      <p>Mark and track student attendance in real-time.</p>
+<main>
+  <section class="feature-hero">
+    <div class="feature-hero-inner">
+      <span class="section-kicker">THE SHALATRACK PLATFORM</span>
+      <h1>Everything your school needs.<br><span>Connected in one place.</span></h1>
+      <p>From daily attendance to fee records and parent communication, ShalaTrack helps school teams organise important work through one simple platform.</p>
+      <div class="feature-hero-actions">
+        <a href="contact.html#contact-form" class="btn primary-cta">Book a free demo <span>→</span></a>
+        <a href="#all-features" class="feature-text-link">Explore all features ↓</a>
+      </div>
     </div>
-
-    <div class="feature-card">
-      <h3>📲 WhatsApp Alerts</h3>
-      <p>Notify parents instantly about absentees.</p>
+    <div class="feature-hero-art" aria-hidden="true">
+      <div class="feature-orbit orbit-a"></div>
+      <div class="feature-orbit orbit-b"></div>
+      <div class="feature-hub"><span>ST</span><b>One school.<br>One workspace.</b></div>
+      <div class="feature-float float-attendance">✓ <span>Attendance</span></div>
+      <div class="feature-float float-parents">↗ <span>Parent updates</span></div>
+      <div class="feature-float float-fees">₹ <span>Fee records</span></div>
+      <div class="feature-float float-reports">▤ <span>Reports</span></div>
     </div>
+  </section>
 
-    <div class="feature-card">
-      <h3>👨‍🏫 Teacher Dashboard</h3>
-      <p>Simple interface for teachers to manage classes.</p>
+  <section class="feature-intro" id="all-features">
+    <span class="section-kicker">BUILT FOR SCHOOL WORKFLOWS</span>
+    <h2>Tools for the people<br>who keep schools moving.</h2>
+    <p>Explore the key areas ShalaTrack brings together for administrators, teachers and school teams.</p>
+  </section>
+
+  <section class="feature-catalog">
+    <article class="feature-detail feature-detail-blue">
+      <div class="feature-detail-icon">✓</div>
+      <div class="feature-detail-copy">
+        <span class="feature-tag">01 · DAILY OPERATIONS</span>
+        <h2>Attendance management</h2>
+        <p>Make daily attendance easier to record and review. Teachers can submit attendance while authorised school staff can access attendance information and history.</p>
+        <ul>
+          <li>Class-wise student attendance</li>
+          <li>Daily attendance submission</li>
+          <li>Attendance history and records</li>
+          <li>Absence information for school follow-up</li>
+        </ul>
+      </div>
+      <div class="feature-detail-visual attendance-visual">
+        <div class="mini-window">
+          <div class="mini-window-head"><span></span><span></span><span></span><b>Attendance</b></div>
+          <div class="mini-row"><i class="mini-avatar">A</i><span>Student record</span><b class="present">Present</b></div>
+          <div class="mini-row"><i class="mini-avatar green-avatar">R</i><span>Student record</span><b class="absent">Absent</b></div>
+          <div class="mini-row"><i class="mini-avatar violet-avatar">S</i><span>Student record</span><b class="present">Present</b></div>
+          <div class="mini-progress"><span></span></div>
+          <small>Attendance overview</small>
+        </div>
+      </div>
+    </article>
+
+    <article class="feature-detail feature-detail-reverse">
+      <div class="feature-detail-icon green-feature-icon">↗</div>
+      <div class="feature-detail-copy">
+        <span class="feature-tag">02 · PARENT COMMUNICATION</span>
+        <h2>WhatsApp parent alerts</h2>
+        <p>Help schools keep parents informed with attendance-related messages and important school communication through the configured WhatsApp workflow.</p>
+        <ul>
+          <li>Absence notifications to parents</li>
+          <li>School-to-parent communication</li>
+          <li>Fee reminder communication</li>
+          <li>School-specific messaging setup</li>
+        </ul>
+      </div>
+      <div class="feature-detail-visual message-visual">
+        <div class="message-card">
+          <div class="message-top"><span class="message-avatar">ST</span><b>School notification</b><small>WhatsApp</small></div>
+          <div class="message-bubble">A school attendance update is available. Please contact the school if you need assistance.</div>
+          <div class="message-time">School communication preview</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="feature-detail">
+      <div class="feature-detail-icon violet-feature-icon">▦</div>
+      <div class="feature-detail-copy">
+        <span class="feature-tag">03 · SCHOOL STAFF</span>
+        <h2>Teacher dashboard</h2>
+        <p>Give teachers a focused workspace for their everyday school tasks, with access to the classes and attendance workflows assigned to them.</p>
+        <ul>
+          <li>Teacher-focused dashboard</li>
+          <li>Class and student access</li>
+          <li>Attendance submission workflow</li>
+          <li>Simple navigation for routine tasks</li>
+        </ul>
+      </div>
+      <div class="feature-detail-visual teacher-visual">
+        <div class="teacher-panel">
+          <div class="teacher-welcome"><small>TEACHER WORKSPACE</small><b>Welcome back</b><span>Your classes at a glance</span></div>
+          <div class="teacher-class"><span class="class-symbol">10</span><span><b>Class overview</b><small>Student attendance</small></span><i>→</i></div>
+          <div class="teacher-class"><span class="class-symbol class-symbol-green">08</span><span><b>Class overview</b><small>Student attendance</small></span><i>→</i></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="feature-detail feature-detail-reverse">
+      <div class="feature-detail-icon orange-feature-icon">₹</div>
+      <div class="feature-detail-copy">
+        <span class="feature-tag">04 · SCHOOL FINANCE WORKFLOWS</span>
+        <h2>Fee management</h2>
+        <p>Organise student fee information and give school administrators a clearer way to review collections and outstanding amounts.</p>
+        <ul>
+          <li>Student fee records</li>
+          <li>Tuition, transport and hostel fee categories</li>
+          <li>Paid and unpaid fee views</li>
+          <li>Fee reports and filters</li>
+          <li>Installment selection and due-date tracking</li>
+        </ul>
+      </div>
+      <div class="feature-detail-visual fee-visual">
+        <div class="fee-panel">
+          <small>FEE MANAGEMENT</small>
+          <b>Fee records</b>
+          <div class="fee-tabs"><span>All</span><span>Paid</span><span>Pending</span></div>
+          <div class="fee-line"><span>Tuition fee</span><b>Recorded</b></div>
+          <div class="fee-line"><span>Transport fee</span><b>Recorded</b></div>
+          <div class="fee-line"><span>Hostel fee</span><b>Recorded</b></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="feature-detail">
+      <div class="feature-detail-icon blue-feature-icon">▤</div>
+      <div class="feature-detail-copy">
+        <span class="feature-tag">05 · VISIBILITY & INSIGHTS</span>
+        <h2>Attendance reports and history</h2>
+        <p>Make attendance information easier to review with records and reports that help school teams understand attendance activity over time.</p>
+        <ul>
+          <li>Attendance history</li>
+          <li>Student attendance details</li>
+          <li>Class-level attendance review</li>
+          <li>Reports for school administration</li>
+        </ul>
+      </div>
+      <div class="feature-detail-visual report-visual">
+        <div class="report-panel">
+          <div class="report-head"><b>Attendance report</b><span>Overview</span></div>
+          <div class="report-chart"><i style="height:42%"></i><i style="height:65%"></i><i style="height:52%"></i><i style="height:82%"></i><i style="height:69%"></i><i style="height:91%"></i><i style="height:73%"></i></div>
+          <div class="report-days"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="feature-detail feature-detail-reverse">
+      <div class="feature-detail-icon green-feature-icon">🏫</div>
+      <div class="feature-detail-copy">
+        <span class="feature-tag">06 · SCHOOL ADMINISTRATION</span>
+        <h2>Admin panel and school management</h2>
+        <p>Support authorised administrators with a central place to manage school information, users and important operational records.</p>
+        <ul>
+          <li>School administration dashboard</li>
+          <li>Student and teacher management</li>
+          <li>Class and school information management</li>
+          <li>Centralised visibility for supported multi-school operations</li>
+        </ul>
+      </div>
+      <div class="feature-detail-visual admin-visual">
+        <div class="admin-panel">
+          <div class="admin-panel-title"><span class="admin-logo">S</span><b>Admin workspace</b></div>
+          <div class="admin-stat-grid"><div><small>Students</small><b>Records</b></div><div><small>Teachers</small><b>Directory</b></div></div>
+          <div class="admin-list-line"><i></i><span>School information</span></div>
+          <div class="admin-list-line"><i></i><span>Manage classes</span></div>
+          <div class="admin-list-line"><i></i><span>Reports and records</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="feature-detail">
+      <div class="feature-detail-icon violet-feature-icon">♙</div>
+      <div class="feature-detail-copy">
+        <span class="feature-tag">07 · STUDENT RECORDS</span>
+        <h2>Student admission and profiles</h2>
+        <p>Keep student information organised from admission onwards, with access to student details and related school records.</p>
+        <ul>
+          <li>Student admission records</li>
+          <li>Student profile management</li>
+          <li>Class and section information</li>
+          <li>Parent and contact information</li>
+          <li>Student fee information linked to records</li>
+        </ul>
+      </div>
+      <div class="feature-detail-visual student-visual">
+        <div class="student-card">
+          <div class="student-card-top"><span class="student-avatar">ST</span><div><b>Student profile</b><small>School record</small></div></div>
+          <div class="student-field"><small>Admission details</small><b>Student information</b></div>
+          <div class="student-field"><small>Class details</small><b>Class and section</b></div>
+          <div class="student-field"><small>Parent contact</small><b>Contact information</b></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="feature-detail feature-detail-reverse">
+      <div class="feature-detail-icon orange-feature-icon">!</div>
+      <div class="feature-detail-copy">
+        <span class="feature-tag">08 · STUDENT SAFETY COMMUNICATION</span>
+        <h2>Absence and emergency alerts</h2>
+        <p>Help schools communicate important absence and emergency information to parents through supported notification workflows.</p>
+        <ul>
+          <li>Student absence alerts</li>
+          <li>Emergency communication workflow</li>
+          <li>Parent notification support</li>
+          <li>School-level alert handling</li>
+        </ul>
+      </div>
+      <div class="feature-detail-visual alert-visual">
+        <div class="alert-card"><span class="alert-symbol">!</span><div><b>School alert</b><p>Important information for parent communication.</p><small>Notification preview</small></div></div>
+      </div>
+    </article>
+
+    <article class="feature-detail">
+      <div class="feature-detail-icon blue-feature-icon">⌖</div>
+      <div class="feature-detail-copy">
+        <span class="feature-tag">09 · TRANSPORT</span>
+        <h2>School bus tracking</h2>
+        <p>Planned transport capabilities are intended to help schools share bus movement and delay updates with parents.</p>
+        <ul>
+          <li>Planned bus location tracking</li>
+          <li>Planned next-stop notifications</li>
+          <li>Planned bus delay updates</li>
+        </ul>
+        <span class="coming-soon-label">Planned feature · Coming soon</span>
+      </div>
+      <div class="feature-detail-visual transport-visual">
+        <div class="route-card">
+          <div class="route-top"><b>School transport</b><span>Preview concept</span></div>
+          <div class="route-line"><i></i><i></i><i></i><i></i></div>
+          <div class="route-labels"><span>School</span><span>Stops</span><span>Home</span></div>
+          <div class="route-note">Transport tracking concept</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="feature-detail feature-detail-reverse">
+      <div class="feature-detail-icon green-feature-icon">▣</div>
+      <div class="feature-detail-copy">
+        <span class="feature-tag">10 · PARENT EXPERIENCE</span>
+        <h2>Parent app experience</h2>
+        <p>A dedicated parent app experience is being developed to make school information and parent communication more accessible.</p>
+        <ul>
+          <li>Planned parent access to school updates</li>
+          <li>Planned attendance information</li>
+          <li>Planned parent-facing app experience</li>
+        </ul>
+        <span class="coming-soon-label">In development</span>
+      </div>
+      <div class="feature-detail-visual parent-visual">
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen"><span class="phone-logo">ST</span><b>Parent app</b><small>School information, in one place.</small><div class="phone-placeholder"></div><div class="phone-placeholder short"></div></div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="feature-cta">
+    <span class="section-kicker">SEE WHAT YOUR SCHOOL CAN DO</span>
+    <h2>Let's explore the right setup<br>for your school.</h2>
+    <p>Book a free demo and discuss your school's attendance, communication and administration needs.</p>
+    <a href="contact.html#contact-form" class="btn primary-cta">Book a free demo <span>→</span></a>
+  </section>
+</main>
+
+<footer class="home-footer">
+  <div class="footer-main">
+    <div class="footer-brand">
+      <a class="logo home-logo" href="index.html"><span class="logo-blue">SHALA</span><span class="logo-green">TRACK</span></a>
+      <p>Smart attendance. Simpler school management.</p>
     </div>
-
-    <div class="feature-card">
-      <h3>📈 Student Reports</h3>
-      <p>View attendance trends and performance insights.</p>
+    <div class="footer-nav">
+      <b>Explore</b>
+      <a href="features.html">Features</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
     </div>
-
-    <div class="feature-card">
-      <h3>🏫 Admin Panel</h3>
-      <p>Manage entire school operations from one place.</p>
+    <div class="footer-nav">
+      <b>Support</b>
+      <a href="contact.html">Contact us</a>
+      <a href="privacy-policy.html">Privacy policy</a>
+      <a href="terms.html">Terms &amp; conditions</a>
     </div>
-
-    <div class="feature-card">
-      <h3>🚍 Transport Tracking</h3>
-      <p>Coming soon — track school transport easily.</p>
+    <div class="footer-contact">
+      <b>See ShalaTrack in action</b>
+      <p>Have questions about bringing ShalaTrack to your school?</p>
+      <a href="contact.html#contact-form">Book a demo <span>↗</span></a>
     </div>
-
   </div>
-
-</section>
-
-<!-- CTA -->
-<section class="cta">
-  <div class="cta-text">
-    <h1>Ready to simplify your school?</h1>
-    <p>Start using ShalaTrack today.</p>
-    <button class="btn">Get Free Demo</button>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <h3>ShalaTrack</h3>
-  <p>Smart School Management System</p>
+  <div class="footer-bottom"><span>© 2027 ShalaTrack. All rights reserved.</span><span>Built to support better school workflows.</span></div>
 </footer>
+
+<script>
+function toggleMenu() {
+  const nav = document.getElementById("nav-links");
+  const toggle = document.querySelector(".menu-toggle");
+  const isOpen = nav.classList.toggle("active");
+  toggle.setAttribute("aria-expanded", String(isOpen));
+  toggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+}
+
+document.querySelectorAll("#nav-links a").forEach((link) => {
+  link.addEventListener("click", () => {
+    const nav = document.getElementById("nav-links");
+    const toggle = document.querySelector(".menu-toggle");
+    nav.classList.remove("active");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.setAttribute("aria-label", "Open navigation");
+  });
+});
+</script>
 
 </body>
 </html>
