@@ -2,113 +2,127 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Pricing - ShalaTrack</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta name="description" content="Explore ShalaTrack school management pricing for attendance, parent alerts, fee tracking and school operations.">
+  <meta name="theme-color" content="#1769e8">
+  <title>Pricing Plans | ShalaTrack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
+<body class="pricing-page">
 
-<body>
-
-<!-- NAVBAR -->
-<header class="navbar">
-  <div class="logo">
-    <span class="logo-blue">SHALA</span>
-    <span class="logo-green">TRACK</span>
-  </div>
-
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="features.html">Features</a>
-    <a href="pricing.html">Pricing</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-    <a href="privacy-policy.html">privacy&policy</a>
-    <a href="terms.html">Terms & Conditions</a>
-  </nav>
-
-  <a href="contact.html#contact-form" class="btn">Get Demo</a>
-</header>
-
-<!-- HERO -->
-<section class="hero" style="text-align:center; flex-direction:column;">
-  <h1>Simple, Transparent Pricing</h1>
-  <p>Only pay for what you use. No hidden charges.</p>
-</section>
-
-<!-- PRICING -->
-<section class="pricing">
-
-  <!-- STARTER -->
-  <div class="pricing-card">
-    <h2>Starter</h2>
-    <h1>₹3.5</h1>
-    <p>per student / month</p>
-
-    <ul>
-      <li>✔ Attendance tracking</li>
-      <li>✔ Teacher dashboard</li>
-      <li>✔ Student management</li>
-      <li>✔ Basic reports</li>
-      <li>✔ WhatsApp absentee alerts 📲</li>
-    </ul>
-
+  <header class="navbar">
+    <a class="logo" href="index.html" aria-label="ShalaTrack home">
+      <span class="logo-blue">SHALA</span><span class="logo-green">TRACK</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="pricing.html" aria-current="page">Pricing</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+    </nav>
     <a href="contact.html#contact-form" class="btn">Get Demo</a>
-  </div>
+  </header>
 
-  <!-- PRO -->
-  <div class="pricing-card highlight">
-    <h2>Pro</h2>
-    <h1>₹5</h1>
-    <p>per student / month</p>
+  <main>
+    <section class="pricing-hero">
+      <div class="pricing-hero-inner">
+        <span class="section-kicker">Straightforward plans for schools</span>
+        <h1>Simple pricing.<br><span>Smarter school management.</span></h1>
+        <p>Choose the ShalaTrack plan that fits your institution. Start with the essentials and add more tools as your school grows.</p>
+        <div class="pricing-note"><i aria-hidden="true"></i> Clear per-student pricing · Demo before you decide</div>
+      </div>
+    </section>
 
-    <p style="color:#2e7d32; font-weight:600;">Most Popular 🔥</p>
+    <section class="pricing-section" aria-label="ShalaTrack pricing plans">
+      <div class="pricing-grid">
+        <article class="pricing-card">
+          <span class="plan-label">Essentials</span>
+          <h2>Starter</h2>
+          <p class="plan-description">Core tools to simplify everyday attendance and student administration.</p>
+          <div class="price-line"><strong>₹3.5</strong><span>/ student</span></div>
+          <p class="price-caption">per month</p>
+          <div class="plan-divider"></div>
+          <h3>Included features</h3>
+          <ul class="plan-features">
+            <li>Attendance tracking</li>
+            <li>Teacher dashboard</li>
+            <li>Student management</li>
+            <li>Basic attendance reports</li>
+            <li>WhatsApp absentee alerts</li>
+          </ul>
+          <a href="contact.html#contact-form" class="btn">Book a Demo</a>
+        </article>
 
-    <ul>
-      <li>✔ Everything in Starter</li>
-      <li>✔ Fee tracking system 💰</li>
-      <li>✔ Notice board for parents 📢</li>
-      <li>✔ Advanced analytics dashboard</li>
-      <li>✔ Attendance history tracking</li>
-      <li>✔ Priority support</li>
-    </ul>
+        <article class="pricing-card popular">
+          <span class="popular-ribbon">MOST POPULAR</span>
+          <span class="plan-label">Complete school operations</span>
+          <h2>Pro</h2>
+          <p class="plan-description">More visibility and control with fee tracking and expanded reporting.</p>
+          <div class="price-line"><strong>₹5</strong><span>/ student</span></div>
+          <p class="price-caption">per month</p>
+          <div class="plan-divider"></div>
+          <h3>Everything in Starter, plus</h3>
+          <ul class="plan-features">
+            <li>Fee tracking system</li>
+            <li>Parent notice and communication tools</li>
+            <li>Advanced analytics dashboard</li>
+            <li>Attendance history tracking</li>
+            <li>Priority support</li>
+          </ul>
+          <a href="contact.html#contact-form" class="btn">Start with a Demo</a>
+        </article>
 
-    <a href="contact.html#contact-form" class="btn">Start Free Demo</a>
-  </div>
+        <article class="pricing-card enterprise">
+          <span class="plan-label">For growing institutions</span>
+          <h2>Enterprise</h2>
+          <p class="plan-description">A tailored setup for institutions with broader or specialised requirements.</p>
+          <div class="price-line"><strong>Custom</strong></div>
+          <p class="price-caption">based on institution requirements</p>
+          <div class="plan-divider"></div>
+          <h3>Designed around your needs</h3>
+          <ul class="plan-features">
+            <li>Multi-school management</li>
+            <li>Custom integrations</li>
+            <li>Dedicated support arrangements</li>
+            <li>Workflow and automation requirements</li>
+          </ul>
+          <a href="contact.html#contact-form" class="btn">Talk to Our Team</a>
+        </article>
+      </div>
+      <p class="pricing-footnote">Pricing shown is the plan pricing supplied for this page. Confirm final billing terms, applicable taxes, onboarding charges and any messaging charges with the ShalaTrack team before purchase.</p>
+    </section>
 
-  <!-- ENTERPRISE -->
-  <div class="pricing-card">
-    <h2>Enterprise</h2>
-    <h1>Custom</h1>
-    <p>for large institutions</p>
+    <section class="pricing-compare">
+      <div class="pricing-compare-inner">
+        <h2>Not sure which plan is right?</h2>
+        <p>We can walk you through the features and help you evaluate the right setup for your school.</p>
+        <div class="pricing-compare-list">
+          <div><b>Start with attendance</b><span>Choose Starter for essential daily attendance workflows.</span></div>
+          <div><b>Add fee visibility</b><span>Choose Pro when fee tracking and expanded reporting are important.</span></div>
+          <div><b>Discuss a custom setup</b><span>Contact us for multi-school or specialised requirements.</span></div>
+        </div>
+      </div>
+    </section>
 
-    <ul>
-      <li>✔ Multi-school management</li>
-      <li>✔ Custom integrations</li>
-      <li>✔ Dedicated support</li>
-      <li>✔ Full automation</li>
-    </ul>
+    <section class="pricing-cta">
+      <span class="section-kicker">See ShalaTrack in action</span>
+      <h2>Make school operations simpler.</h2>
+      <p>Book a demo and explore how ShalaTrack can support your school team.</p>
+      <a href="contact.html#contact-form" class="btn">Get Your Free Demo</a>
+    </section>
+  </main>
 
-    <a href="contact.html#contact-form" class="btn">Contact Us</a>
-  </div>
-
-</section>
-
-<!-- CTA -->
-<section class="cta">
-  <div class="cta-text">
-    <h1>Start your digital transformation today</h1>
-    <p>Book a demo and see ShalaTrack in action.</p>
-    <a href="contact.html#contact-form" class="btn">Get Free Demo</a>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <h3>ShalaTrack</h3>
-  <p>Smart School Management System</p>
-</footer>
+  <footer class="site-footer">
+    <h3>ShalaTrack</h3>
+    <p>Smart school management, made simpler.</p>
+    <small>© 2027 ShalaTrack. All rights reserved.</small>
+  </footer>
 
 </body>
 </html>
